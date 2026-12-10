@@ -1,5 +1,7 @@
 # Exit Reality: Argentina Liminal
 
+**Live Online Experience:** https://whoisgallifrey.github.io/Exit-Reality-Argentina-Liminal/
+
 An interactive web experience combining a **2D glitching pixel-door landing page** with a **3D liminal space Backrooms art gallery** showcasing 37 nostalgic & liminal Argentine images, ambient trip-hop audio, and a central portal frame.
 
 ## Features
@@ -21,13 +23,3 @@ An interactive web experience combining a **2D glitching pixel-door landing page
 - `Click + Drag` or `FPS Look (Lock Mouse)` — Look around
 - `Click` any frame — Inspect artwork in full resolution
 - `Click` the button inside the central Main Frame (or press `E` near it) — Open the Miro board
-
-## Running Locally
-
-Because WebGL texture loading requires an HTTP origin in most browsers, serve the folder with any static server:
-
-```bash
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000`.
