@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EXIT REALITY // Liminal Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       PART 1: 2D WHITE BLANK LANDING PAGE WITH PIXEL DOOR
+       ========================================================= -->
+  <main id="landing-screen" aria-label="Exit Reality Entrance">
+    <div id="portal-flash" aria-hidden="true"></div>
+
+    <div class="door-stage" id="door-stage">
+      <!-- Glitching Sigils Ring (Neon Green, Red, Purple) -->
+      <div class="sigil-field" aria-hidden="true">
+        <!-- Top Left Sigil: Esoteric Eye -->
+        <svg class="sigil sigil-tl" viewBox="0 0 24 24" shape-rendering="crispEdges">
+          <rect x="9" y="4" width="6" height="2" />
+          <rect x="6" y="6" width="3" height="2" />
+          <rect x="15" y="6" width="3" height="2" />
+          <rect x="4" y="8" width="2" height="2" />
+          <rect x="18" y="8" width="2" height="2" />
+          <rect x="2" y="10" width="2" height="4" />
+          <rect x="20" y="10" width="2" height="4" />
+          <rect x="4" y="14" width="2" height="2" />
+          <rect x="18" y="14" width="2" height="2" />
+          <rect x="6" y="16" width="3" height="2" />
+          <rect x="15" y="16" width="3" height="2" />
+          <rect x="9" y="18" width="6" height="2" />
+          <rect x="10" y="9" width="4" height="6" />
+          <rect x="9" y="10" width="6" height="4" />
+          <rect x="11" y="11" width="2" height="2" fill="#ffffff" />
+          <rect x="11" y="1" width="2" height="3" />
+          <rect x="11" y="20" width="2" height="3" />
+        </svg>
+
+        <!-- Top Right Sigil: Inverted Portal Rune -->
+        <svg class="sigil sigil-tr" viewBox="0 0 24 24" shape-rendering="crispEdges">
+          <rect x="11" y="2" width="2" height="20" />
+          <rect x="4" y="6" width="16" height="2" />
+          <rect x="6" y="8" width="2" height="6" />
+          <rect x="16" y="8" width="2" height="6" />
+          <rect x="8" y="14" width="8" height="2" />
+          <rect x="3" y="18" width="4" height="2" />
+          <rect x="17" y="18" width="4" height="2" />
+          <rect x="9" y="3" width="6" height="2" />
+        </svg>
+
+        <!-- Mid Left Sigil: Fractured Labyrinth Cross -->
+        <svg class="sigil sigil-ml" viewBox="0 0 24 24" shape-rendering="crispEdges">
+          <rect x="10" y="2" width="4" height="4" />
+          <rect x="11" y="6" width="2" height="12" />
+          <rect x="3" y="11" width="18" height="2" />
+          <rect x="5" y="7" width="2" height="4" />
+          <rect x="17" y="13" width="2" height="4" />
+          <rect x="7" y="17" width="10" height="2" />
+          <rect x="9" y="20" width="6" height="2" />
+        </svg>
+
+        <!-- Mid Right Sigil: Tri-Phase Key -->
+        <svg class="sigil sigil-mr" viewBox="0 0 24 24" shape-rendering="crispEdges">
+          <rect x="8" y="3" width="8" height="2" />
+          <rect x="6" y="5" width="2" height="6" />
+          <rect x="16" y="5" width="2" height="6" />
+          <rect x="8" y="11" width="8" height="2" />
+          <rect x="11" y="13" width="2" height="9" />
+          <rect x="13" y="16" width="4" height="2" />
+          <rect x="13" y="19" width="3" height="2" />
+          <rect x="10" y="7" width="4" height="2" />
+        </svg>
+
+        <!-- Bottom Left Sigil: Signal Serpent -->
+        <svg class="sigil sigil-bl" viewBox="0 0 24 24" shape-rendering="crispEdges">
+          <rect x="4" y="4" width="6" height="2" />
+          <rect x="10" y="6" width="2" height="4" />
+          <rect x="12" y="10" width="6" height="2" />
+          <rect x="18" y="12" width="2" height="4" />
+          <rect x="6" y="16" width="12" height="2" />
+          <rect x="4" y="18" width="4" height="2" />
+          <rect x="14" y="4" width="4" height="2" />
+        </svg>
+
+        <!-- Bottom Right Sigil: Threshold Diamond -->
+        <svg class="sigil sigil-br" viewBox="0 0 24 24" shape-rendering="crispEdges">
+          <rect x="11" y="2" width="2" height="2" />
+          <rect x="9" y="4" width="2" height="2" />
+          <rect x="13" y="4" width="2" height="2" />
+          <rect x="7" y="6" width="2" height="4" />
+          <rect x="15" y="6" width="2" height="4" />
+          <rect x="5" y="10" width="2" height="4" />
+          <rect x="17" y="10" width="2" height="4" />
+          <rect x="7" y="14" width="2" height="4" />
+          <rect x="15" y="14" width="2" height="4" />
+          <rect x="9" y="18" width="2" height="2" />
+          <rect x="13" y="18" width="2" height="2" />
+          <rect x="11" y="20" width="2" height="2" />
+          <rect x="10" y="10" width="4" height="4" />
+        </svg>
+      </div>
+
+      <!-- "EXIT REALITY" Pixel Sign -->
+      <div class="exit-sign-wrap">
+        <div class="exit-sign" data-text="EXIT REALITY">
+          <span class="sign-icon" aria-hidden="true">&#9664;</span>
+          <span class="sign-text">EXIT REALITY</span>
+          <span class="sign-icon" aria-hidden="true">&#9654;</span>
+        </div>
+      </div>
+
+      <!-- 2D Pixel Door (Clickable Button) -->
+      <button
+        type="button"
+        id="pixel-door-btn"
+        class="pixel-door-btn"
+        aria-label="Open the pixel door to enter the 3D liminal gallery"
+      >
+        <!-- Pixel Frame + Interior Liminal Void -->
+        <div class="door-frame-outer">
+          <div class="door-void" aria-hidden="true">
+            <div class="void-corridor"></div>
+            <div class="void-glow"></div>
+          </div>
+
+          <!-- Door Leaf (Swings Open on Click) -->
+          <div class="door-leaf" id="door-leaf">
+            <!-- Base Pixel Door SVG -->
+            <svg
+              class="pixel-door-svg door-main"
+              viewBox="0 0 36 56"
+              shape-rendering="crispEdges"
+              aria-hidden="true"
+            >
+              <!-- Outer door bevel & body -->
+              <rect x="0" y="0" width="36" height="56" fill="#0e0e14" />
+              <rect x="1" y="1" width="34" height="54" fill="#1b1c26" />
+              <rect x="2" y="2" width="32" height="52" fill="#12131c" />
+
+              <!-- Upper recessed pixel panel -->
+              <rect x="6" y="6" width="24" height="18" fill="#09090f" />
+              <rect x="7" y="7" width="22" height="16" fill="#181a28" />
+              <rect x="8" y="8" width="20" height="14" fill="#10111a" />
+              <!-- Subtle pixel sigil etched on upper panel -->
+              <rect x="17" y="10" width="2" height="10" fill="#39ff14" opacity="0.7" />
+              <rect x="14" y="13" width="8" height="2" fill="#b026ff" opacity="0.75" />
+              <rect x="16" y="16" width="4" height="2" fill="#00d4ff" opacity="0.7" />
+
+              <!-- Lower recessed pixel panels (twin) -->
+              <rect x="6" y="28" width="10" height="20" fill="#09090f" />
+              <rect x="7" y="29" width="8" height="18" fill="#181a28" />
+              <rect x="8" y="30" width="6" height="16" fill="#10111a" />
+
+              <rect x="20" y="28" width="10" height="20" fill="#09090f" />
+              <rect x="21" y="29" width="8" height="18" fill="#181a28" />
+              <rect x="22" y="30" width="6" height="16" fill="#10111a" />
+
+              <!-- Pixel doorknob & plate -->
+              <rect x="28" y="25" width="4" height="6" fill="#2a2d3d" />
+              <rect x="29" y="27" width="3" height="2" fill="#39ff14" />
+              <rect x="30" y="27" width="1" height="1" fill="#ffffff" />
+
+              <!-- Pixel hinge markers -->
+              <rect x="0" y="8" width="2" height="5" fill="#b026ff" />
+              <rect x="0" y="26" width="2" height="5" fill="#00d4ff" />
+              <rect x="0" y="44" width="2" height="5" fill="#39ff14" />
+
+              <!-- Bottom threshold pixel wear -->
+              <rect x="2" y="52" width="32" height="2" fill="#242738" />
+            </svg>
+
+            <!-- Glitch Ghost Layers (Neon Green, Purple, Blue) -->
+            <svg
+              class="pixel-door-svg door-glitch glitch-green"
+              viewBox="0 0 36 56"
+              shape-rendering="crispEdges"
+              aria-hidden="true"
+            >
+              <rect x="0" y="0" width="36" height="56" fill="none" stroke="#39ff14" stroke-width="2" />
+              <rect x="6" y="6" width="24" height="18" fill="none" stroke="#39ff14" stroke-width="1" />
+              <rect x="28" y="25" width="4" height="6" fill="#39ff14" />
+            </svg>
+
+            <svg
+              class="pixel-door-svg door-glitch glitch-purple"
+              viewBox="0 0 36 56"
+              shape-rendering="crispEdges"
+              aria-hidden="true"
+            >
+              <rect x="0" y="0" width="36" height="56" fill="none" stroke="#b026ff" stroke-width="2" />
+              <rect x="6" y="28" width="10" height="20" fill="none" stroke="#b026ff" stroke-width="1" />
+              <rect x="20" y="28" width="10" height="20" fill="none" stroke="#b026ff" stroke-width="1" />
+            </svg>
+
+            <svg
+              class="pixel-door-svg door-glitch glitch-blue"
+              viewBox="0 0 36 56"
+              shape-rendering="crispEdges"
+              aria-hidden="true"
+            >
+              <rect x="0" y="0" width="36" height="56" fill="none" stroke="#00d4ff" stroke-width="2" />
+              <rect x="14" y="13" width="8" height="2" fill="#00d4ff" />
+              <rect x="17" y="10" width="2" height="10" fill="#00d4ff" />
+            </svg>
+          </div>
+        </div>
+
+        <span class="door-prompt">[ CLICK DOOR TO ENTER ]</span>
+      </button>
+    </div>
+  </main>
+
+  <!-- =========================================================
+       PART 2: 3D LIMINAL SPACE BACKROOM ART GALLERY
+       ========================================================= -->
+  <section id="gallery-screen" class="hidden" aria-label="3D Liminal Backroom Gallery">
+    <!-- WebGL & Fallback CSS3D Containers -->
+    <div id="webgl-container"></div>
+    <div id="css3d-container"></div>
+
+    <!-- Crosshair for Pointer-Lock Mode -->
+    <div id="crosshair" class="hidden" aria-hidden="true"></div>
+
+    <!-- Top-Left Controls / Info HUD -->
+    <div class="hud-panel hud-top-left">
+      <div class="hud-title">
+        <span class="hud-dot"></span>
+        <span>EXIT REALITY // BACKROOM ARCHIVE</span>
+      </div>
+      <p class="hud-controls">
+        <span><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move</span>
+        <span><kbd>Drag</kbd> or <kbd>Click Lock</kbd> Look</span>
+        <span><kbd>Click Frame</kbd> Inspect</span>
+      </p>
+      <div class="hud-actions">
+        <button type="button" id="pointer-lock-btn" class="hud-btn">
+          FPS LOOK (LOCK MOUSE)
+        </button>
+        <button type="button" id="goto-center-btn" class="hud-btn hud-btn-accent">
+          FACE MAIN FRAME
+        </button>
+      </div>
+    </div>
+
+    <!-- Top-Right Ambient Music On/Off Interface -->
+    <div class="hud-panel hud-top-right" role="region" aria-label="Ambient Music Controls">
+      <button
+        type="button"
+        id="music-toggle-btn"
+        class="music-toggle is-on"
+        aria-pressed="true"
+      >
+        <span class="eq-bars" aria-hidden="true">
+          <i></i><i></i><i></i><i></i>
+        </span>
+        <span class="music-label">MUSIC: <strong id="music-state-text">ON</strong></span>
+      </button>
+      <div class="music-meta">
+        <span class="track-name" title="09_ambient_minimal_british_trip_hop">
+          09_ambient_minimal_british_trip_hop
+        </span>
+        <input
+          type="range"
+          id="music-volume"
+          min="0"
+          max="1"
+          step="0.05"
+          value="0.6"
+          aria-label="Music Volume"
+        />
+      </div>
+    </div>
+
+    <!-- Center-Bottom Interactive Prompt (appears when looking at Main Frame Button or Artwork) -->
+    <div id="interaction-prompt" class="interaction-prompt hidden" aria-live="polite">
+      <span id="interaction-text"></span>
+      <button type="button" id="interaction-action-btn" class="hud-btn hud-btn-portal hidden">
+        OPEN MIRO BOARD &rarr;
+      </button>
+    </div>
+
+    <!-- Mobile / On-Screen Movement Pad (optional convenient touch controls) -->
+    <div class="touch-pad" aria-label="Movement Controls">
+      <button type="button" class="pad-btn pad-up" data-move="forward" aria-label="Move Forward">&#9650;</button>
+      <button type="button" class="pad-btn pad-left" data-move="left" aria-label="Move Left">&#9664;</button>
+      <button type="button" class="pad-btn pad-down" data-move="backward" aria-label="Move Backward">&#9660;</button>
+      <button type="button" class="pad-btn pad-right" data-move="right" aria-label="Move Right">&#9654;</button>
+    </div>
+
+    <!-- File:// Notice if needed -->
+    <div id="file-mode-notice" class="file-notice hidden">
+      Running in local file mode (hybrid 3D frame projection). For full WebGL lighting on frames, serve via a local HTTP server.
+    </div>
+
+    <!-- Ambient Audio Element -->
+    <audio
+      id="ambient-audio"
+      src="Music/09_ambient_minimal_british_trip_hop_Tmp1-00_Tk250_Tp0-90_Cfg7-9.wav"
+      loop
+      preload="auto"
+    ></audio>
+  </section>
+
+  <!-- Artwork Inspection Lightbox Modal -->
+  <div id="artwork-modal" class="artwork-modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-card">
+      <button type="button" id="modal-close-btn" class="modal-close" aria-label="Close artwork view">&times;</button>
+      <div class="modal-frame">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-caption">
+        <span id="modal-index" class="modal-index"></span>
+        <h2 id="modal-title"></h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Three.js r128 + CSS3DRenderer (classic UMD scripts so both HTTP and file:// work cleanly) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/renderers/CSS3DRenderer.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
